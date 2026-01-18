@@ -1,5 +1,6 @@
-import { StyleSheet, Text, View } from 'react-native';
 import React from 'react';
+
+import { StyleSheet, Text, View } from 'react-native';
 
 const FlatCards = () => {
   return (
@@ -15,7 +16,7 @@ const FlatCards = () => {
         <View style={[styles.card, styles.blueCard]}>
           <Text>😴</Text>
         </View>
-        <View style={[styles.card, styles.greenCard]}>
+        <View style={[styles.card, styles.grayCard]}>
           <Text>🥲</Text>
         </View>
       </View>
@@ -27,7 +28,7 @@ export default FlatCards;
 
 const styles = StyleSheet.create({
   flatCardsContainer: {
-    marginLeft: 5,
+    margin: 5,
   },
   headingText: {
     fontSize: 24,
@@ -43,11 +44,11 @@ const styles = StyleSheet.create({
     gap: 7,
   },
   card: {
-    flex: 1,
+    flex: 1, // using this will make individual card to expand such that all the cards be in the screen, don't go off the screen even though the width of the card is hard coded
     justifyContent: 'center',
     alignItems: 'center',
     height: 80,
-    width: 100,
+    width: 300,
     borderRadius: 8,
   },
   redCard: {
@@ -58,5 +59,8 @@ const styles = StyleSheet.create({
   },
   blueCard: {
     backgroundColor: '#3b82f6',
+  },
+  grayCard: {
+    backgroundColor: '#707070',
   },
 });
