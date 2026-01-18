@@ -7,8 +7,6 @@ import {
   TouchableOpacity,
 } from 'react-native';
 
-const blogImage = require('../../assets/images/blogImage.jpeg');
-
 const ActionCard = () => {
   function openWebsite(websiteUrl: string) {
     Linking.openURL(websiteUrl)
@@ -68,8 +66,7 @@ export default ActionCard;
 const styles = StyleSheet.create({
   parentContainer: {
     paddingHorizontal: 7,
-    paddingTop: 7,
-    paddingBottom: 14,
+    paddingVertical: 7,
   },
   headingText: {
     fontSize: 24,

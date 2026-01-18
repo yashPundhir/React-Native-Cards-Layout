@@ -12,6 +12,8 @@ import FancyCard from './src/components/common/FancyCard';
 
 import ActionCard from './src/components/common/ActionCard';
 
+import ContactList from './src/components/common/ContactList';
+
 const App = () => {
   return (
     <SafeAreaProvider>
@@ -21,6 +23,7 @@ const App = () => {
           <ElevatedCards />
           <FancyCard />
           <ActionCard />
+          <ContactList />
         </ScrollView>
       </SafeAreaView>
     </SafeAreaProvider>
